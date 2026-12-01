@@ -531,5 +531,168 @@
         }
       }
     ]
+  },
+  {
+    "id": "2026-12-01-step-drill",
+    "cat": "swing",
+    "name": "Step Drill",
+    "min": 10,
+    "where": "Range",
+    "need": "7 iron, 5 balls",
+    "added": "2026-12-01",
+    "steps": [
+      {
+        "t": "Set up like normal, with no ball yet. Your front foot is the one closer to the target.",
+        "s": {
+          "k": "g",
+          "seq": [
+            "address"
+          ],
+          "hl": "feet",
+          "label": "Normal setup"
+        }
+      },
+      {
+        "t": "Move your front foot back until it's next to your back foot.",
+        "s": {
+          "k": "g",
+          "seq": [
+            "address"
+          ],
+          "stance": 6,
+          "hl": "feet",
+          "label": "Feet together"
+        }
+      },
+      {
+        "t": "Swing back slowly to the top. Keep your feet together.",
+        "s": {
+          "k": "g",
+          "seq": [
+            "address",
+            "takeaway",
+            "top"
+          ],
+          "stance": 6,
+          "slow": 2,
+          "label": "Swing back"
+        }
+      },
+      {
+        "t": "Step your front foot back to where it started. Then swing through to the finish.",
+        "s": {
+          "k": "g",
+          "seq": [
+            "top",
+            "down",
+            "impact",
+            "finish"
+          ],
+          "slow": 3,
+          "hl": "feet",
+          "label": "Step, then swing"
+        }
+      },
+      {
+        "t": "Do 5 with no ball, then hit 5 easy shots. End each one balanced on your front foot.",
+        "s": {
+          "k": "g",
+          "seq": [
+            "finish"
+          ],
+          "hl": "feet",
+          "label": "Balanced on front foot"
+        }
+      }
+    ]
+  },
+  {
+    "id": "2026-12-01-watch-the-handle",
+    "cat": "chip",
+    "name": "Watch the Handle",
+    "min": 10,
+    "where": "Practice green",
+    "need": "Wedge, 5 balls",
+    "added": "2026-12-01",
+    "steps": [
+      {
+        "t": "Get in your chip setup with no ball. Look at the end of the handle, just above your hands.",
+        "s": {
+          "k": "g",
+          "seq": [
+            "chipAddr"
+          ],
+          "stance": 14,
+          "hl": "hands",
+          "label": "Look at the handle"
+        }
+      },
+      {
+        "t": "Make a slow practice chip. Keep watching the handle, not the clubhead.",
+        "s": {
+          "k": "g",
+          "seq": [
+            "chipAddr",
+            "chipBack",
+            "chipThru"
+          ],
+          "stance": 14,
+          "slow": 2,
+          "hl": "hands",
+          "label": "Eyes on the handle"
+        }
+      },
+      {
+        "t": "Move the handle the same distance back and through. Don't let it stop at the bottom. Do 5.",
+        "s": {
+          "k": "g",
+          "seq": [
+            "chipAddr",
+            "chipBack",
+            "chipThru"
+          ],
+          "stance": 14,
+          "slow": 3,
+          "hl": "hands",
+          "label": "Same back and through"
+        }
+      },
+      {
+        "t": "Now add a ball and look at the ball. Chip it with the same feel.",
+        "s": {
+          "k": "g",
+          "seq": [
+            "chipAddr",
+            "chipBack",
+            "chipThru"
+          ],
+          "stance": 14,
+          "ball": true,
+          "shot": "chip",
+          "label": "Eyes on the ball"
+        }
+      },
+      {
+        "t": "Chip 5 balls to one flag. Make one practice chip watching the handle before each ball.",
+        "s": {
+          "k": "f",
+          "flag": 330,
+          "shots": [
+            {
+              "land": 240,
+              "stop": 318,
+              "h": 40,
+              "lbl": "Wedge"
+            },
+            {
+              "land": 246,
+              "stop": 326,
+              "h": 40,
+              "lbl": "Same feel"
+            }
+          ]
+        }
+      }
+    ]
   }
 ]
