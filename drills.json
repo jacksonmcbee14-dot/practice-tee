@@ -694,5 +694,217 @@
         }
       }
     ]
+  },
+  {
+    "id": "2026-12-03-new-target-each-ball",
+    "cat": "long",
+    "name": "New Target Each Ball",
+    "min": 20,
+    "where": "Range",
+    "need": "3 clubs (like a 9 iron, 7 iron and a wood), a bucket of balls",
+    "added": "2026-12-03",
+    "steps": [
+      {
+        "t": "Pick 3 flags on the range: one short, one middle, one long.",
+        "s": {
+          "k": "r",
+          "targets": [
+            [
+              130,
+              150
+            ],
+            [
+              220,
+              105
+            ],
+            [
+              180,
+              55
+            ]
+          ]
+        }
+      },
+      {
+        "t": "Pick the club that reaches the first flag. Stand behind the ball and aim at it.",
+        "s": {
+          "k": "r",
+          "targets": [
+            [
+              130,
+              150
+            ],
+            [
+              220,
+              105
+            ],
+            [
+              180,
+              55
+            ]
+          ],
+          "clubs": [
+            [
+              200,
+              200,
+              176,
+              160
+            ]
+          ],
+          "aim": true
+        }
+      },
+      {
+        "t": "Hit one ball only. Then switch to a new flag and the club for it.",
+        "s": {
+          "k": "r",
+          "targets": [
+            [
+              130,
+              150
+            ],
+            [
+              220,
+              105
+            ],
+            [
+              180,
+              55
+            ]
+          ],
+          "shots": [
+            {
+              "to": [
+                134,
+                148
+              ],
+              "c": -4
+            },
+            {
+              "to": [
+                214,
+                110
+              ],
+              "c": 6
+            },
+            {
+              "to": [
+                160,
+                70
+              ],
+              "c": -12
+            }
+          ]
+        }
+      },
+      {
+        "t": "Never hit the same flag twice in a row. Do your full setup every time, just like on the course.",
+        "s": {
+          "k": "g",
+          "seq": [
+            "address",
+            "takeaway",
+            "top",
+            "down",
+            "impact",
+            "finish"
+          ],
+          "ball": true,
+          "label": "Full setup every ball"
+        }
+      },
+      {
+        "t": "Hit 15 balls this way. Count how many end up close to their flag, and try to beat it next time.",
+        "s": {
+          "k": "g",
+          "seq": [
+            "finish"
+          ],
+          "hl": "hands",
+          "label": "Count the good ones"
+        }
+      }
+    ]
+  },
+  {
+    "id": "2026-12-03-toe-up-check",
+    "cat": "swing",
+    "name": "Toe-Up Check",
+    "min": 10,
+    "where": "Home or Range",
+    "need": "7 iron, a few balls",
+    "added": "2026-12-03",
+    "steps": [
+      {
+        "t": "Set up with no ball. Swing back slowly and stop when your hands reach your hip.",
+        "s": {
+          "k": "g",
+          "seq": [
+            "address",
+            "half"
+          ],
+          "slow": 2,
+          "hl": "hands",
+          "label": "Stop at hip height"
+        }
+      },
+      {
+        "t": "Look at the club. The toe of the club should point up at the sky.",
+        "s": {
+          "k": "g",
+          "seq": [
+            "half"
+          ],
+          "hl": "club",
+          "label": "Toe to the sky"
+        }
+      },
+      {
+        "t": "Now swing through and stop at hip height on the other side. The toe should point up again.",
+        "s": {
+          "k": "g",
+          "seq": [
+            "half",
+            "down",
+            "impact",
+            "through"
+          ],
+          "slow": 2,
+          "hl": "club",
+          "label": "Toe up again"
+        }
+      },
+      {
+        "t": "Make 10 slow practice swings like this. Then hit balls with the same small swing.",
+        "s": {
+          "k": "g",
+          "seq": [
+            "address",
+            "half",
+            "down",
+            "impact",
+            "through"
+          ],
+          "ball": true,
+          "shot": "pitch",
+          "label": "Small swing, solid hit"
+        }
+      },
+      {
+        "t": "When the ball starts flying straight, make your swing a little bigger.",
+        "s": {
+          "k": "g",
+          "seq": [
+            "address",
+            "takeaway",
+            "top",
+            "down",
+            "impact",
+            "finish"
+          ],
+          "ball": true,
+          "label": "Then go bigger"
+        }
+      }
+    ]
   }
 ]
