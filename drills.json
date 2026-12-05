@@ -906,5 +906,295 @@
         }
       }
     ]
+  },
+  {
+    "id": "2026-12-05-top-hand-chips",
+    "cat": "chip",
+    "name": "Top-Hand Chips",
+    "min": 10,
+    "where": "Practice green",
+    "need": "Wedge, 10 balls",
+    "added": "2026-12-05",
+    "steps": [
+      {
+        "t": "Set up for a normal chip. Feet close together, ball in the middle, hands a little ahead of the ball.",
+        "s": {
+          "k": "g",
+          "seq": [
+            "chipAddr"
+          ],
+          "stance": 14,
+          "ball": true,
+          "hl": "hands",
+          "label": "Hands ahead"
+        }
+      },
+      {
+        "t": "Take your bottom hand off the club. Hold it with your top hand only, a little down the handle.",
+        "s": {
+          "k": "g",
+          "seq": [
+            "chipAddr"
+          ],
+          "stance": 14,
+          "ball": true,
+          "hl": "hands",
+          "label": "Top hand only"
+        }
+      },
+      {
+        "t": "Make small chips. Keep your top wrist flat. The handle leads the clubhead through the ball.",
+        "s": {
+          "k": "g",
+          "seq": [
+            "chipAddr",
+            "chipBack",
+            "chipThru"
+          ],
+          "stance": 14,
+          "ball": true,
+          "shot": "chip",
+          "slow": 2,
+          "hl": "hands",
+          "label": "Flat wrist, handle leads"
+        }
+      },
+      {
+        "t": "Hit 5 balls. Try to land each one just onto the green and let it roll to the hole.",
+        "s": {
+          "k": "f",
+          "flag": 320,
+          "shots": [
+            {
+              "land": 225,
+              "stop": 315,
+              "h": 30,
+              "lbl": "Top hand"
+            }
+          ]
+        }
+      },
+      {
+        "t": "Put both hands back on and hit 5 more. Keep the same quiet top wrist.",
+        "s": {
+          "k": "f",
+          "flag": 320,
+          "shots": [
+            {
+              "land": 225,
+              "stop": 315,
+              "h": 30,
+              "lbl": "Top hand"
+            },
+            {
+              "land": 228,
+              "stop": 320,
+              "h": 30,
+              "lbl": "Both hands"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "2026-12-05-three-speed-putt",
+    "cat": "putt",
+    "name": "Three-Speed Putt",
+    "min": 10,
+    "where": "Practice green",
+    "need": "Putter, 3 balls, 1 tee",
+    "added": "2026-12-05",
+    "steps": [
+      {
+        "t": "Find a 10-foot putt that curves. Push a tee in the green where you will putt from.",
+        "s": {
+          "k": "gr",
+          "hole": [
+            300,
+            110
+          ],
+          "balls": [
+            [
+              90,
+              150
+            ]
+          ],
+          "tees": [
+            [
+              80,
+              162
+            ]
+          ],
+          "aim": true,
+          "label": "10 ft putt that curves"
+        }
+      },
+      {
+        "t": "Putt the first ball soft, so it just reaches the hole. Soft putts curve more, so aim higher.",
+        "s": {
+          "k": "gr",
+          "hole": [
+            300,
+            110
+          ],
+          "tees": [
+            [
+              80,
+              162
+            ]
+          ],
+          "rolls": [
+            {
+              "f": [
+                90,
+                150
+              ],
+              "to": [
+                296,
+                112
+              ],
+              "inn": false
+            }
+          ],
+          "labels": [
+            [
+              200,
+              60,
+              "Soft: aim higher"
+            ]
+          ],
+          "label": "Ball 1: just gets there"
+        }
+      },
+      {
+        "t": "Putt the second ball so it would stop about 1 foot past the hole. Aim a little less high.",
+        "s": {
+          "k": "gr",
+          "hole": [
+            300,
+            110
+          ],
+          "tees": [
+            [
+              80,
+              162
+            ]
+          ],
+          "rolls": [
+            {
+              "f": [
+                90,
+                150
+              ],
+              "to": [
+                300,
+                110
+              ],
+              "inn": true
+            }
+          ],
+          "ring": 20,
+          "labels": [
+            [
+              200,
+              60,
+              "Medium: 1 ft past"
+            ]
+          ],
+          "label": "Ball 2: medium"
+        }
+      },
+      {
+        "t": "Putt the third ball firm, so it would roll 2 to 3 feet past. Aim closer to straight.",
+        "s": {
+          "k": "gr",
+          "hole": [
+            300,
+            110
+          ],
+          "tees": [
+            [
+              80,
+              162
+            ]
+          ],
+          "rolls": [
+            {
+              "f": [
+                90,
+                150
+              ],
+              "to": [
+                340,
+                100
+              ],
+              "inn": false
+            }
+          ],
+          "labels": [
+            [
+              200,
+              60,
+              "Firm: aim straighter"
+            ]
+          ],
+          "label": "Ball 3: firm"
+        }
+      },
+      {
+        "t": "Which speed went in or came closest? Do 3 more rounds and use that speed on the course.",
+        "s": {
+          "k": "gr",
+          "hole": [
+            300,
+            110
+          ],
+          "tees": [
+            [
+              80,
+              162
+            ]
+          ],
+          "rolls": [
+            {
+              "f": [
+                90,
+                150
+              ],
+              "to": [
+                296,
+                112
+              ],
+              "inn": false
+            },
+            {
+              "f": [
+                90,
+                150
+              ],
+              "to": [
+                300,
+                110
+              ],
+              "inn": true
+            },
+            {
+              "f": [
+                90,
+                150
+              ],
+              "to": [
+                340,
+                100
+              ],
+              "inn": false
+            }
+          ],
+          "count": true,
+          "label": "Find your best speed"
+        }
+      }
+    ]
   }
 ]
