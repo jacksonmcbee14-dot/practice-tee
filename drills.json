@@ -1196,5 +1196,304 @@
         }
       }
     ]
+  },
+  {
+    "id": "2026-12-07-clip-the-tee",
+    "cat": "long",
+    "name": "Clip the Tee",
+    "min": 15,
+    "where": "Range",
+    "need": "Driver, tees, a bucket of balls",
+    "added": "2026-12-07",
+    "steps": [
+      {
+        "t": "Push a tee into the ground so only a little sticks up. Don't put a ball on it yet.",
+        "s": {
+          "k": "g",
+          "seq": [
+            "address"
+          ],
+          "club": "driver",
+          "stance": 34,
+          "hl": "club",
+          "label": "Tee only, no ball"
+        }
+      },
+      {
+        "t": "Set up like a normal drive, with the tee across from your front heel.",
+        "s": {
+          "k": "g",
+          "seq": [
+            "address"
+          ],
+          "club": "driver",
+          "stance": 34,
+          "hl": "feet",
+          "label": "Tee by front heel"
+        }
+      },
+      {
+        "t": "Make a smooth swing. Try to brush the tee out of the ground so it flies forward. Do 5 swings.",
+        "s": {
+          "k": "g",
+          "seq": [
+            "address",
+            "takeaway",
+            "top",
+            "down",
+            "impact",
+            "finish"
+          ],
+          "club": "driver",
+          "stance": 34,
+          "slow": 2,
+          "hl": "club",
+          "label": "Brush the tee out"
+        }
+      },
+      {
+        "t": "Now put a ball on the tee. Make the same swing and think only about clipping the tee.",
+        "s": {
+          "k": "g",
+          "seq": [
+            "address",
+            "takeaway",
+            "top",
+            "down",
+            "impact",
+            "finish"
+          ],
+          "club": "driver",
+          "stance": 34,
+          "ball": true,
+          "label": "Same swing, add a ball"
+        }
+      },
+      {
+        "t": "Hit 10 balls. If you top one, go back to 2 swings with no ball, then try again.",
+        "s": {
+          "k": "r",
+          "targets": [
+            [
+              200,
+              60
+            ]
+          ],
+          "fairway": true,
+          "shots": [
+            {
+              "to": [
+                205,
+                70
+              ],
+              "c": 4
+            },
+            {
+              "to": [
+                185,
+                80
+              ],
+              "c": -6
+            },
+            {
+              "to": [
+                215,
+                65
+              ],
+              "c": 8
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "2026-12-07-tee-to-tee-stroke",
+    "cat": "putt",
+    "name": "Tee to Tee Stroke",
+    "min": 10,
+    "where": "Practice green",
+    "need": "Putter, 2 tees, 5 balls",
+    "added": "2026-12-07",
+    "steps": [
+      {
+        "t": "Put a ball down. Push one tee in a hand-width behind it and one a hand-width in front of it.",
+        "s": {
+          "k": "gr",
+          "hole": [
+            340,
+            125
+          ],
+          "balls": [
+            [
+              200,
+              125
+            ]
+          ],
+          "tees": [
+            [
+              160,
+              125
+            ],
+            [
+              240,
+              125
+            ]
+          ],
+          "labels": [
+            [
+              160,
+              105,
+              "back"
+            ],
+            [
+              240,
+              105,
+              "through"
+            ]
+          ],
+          "label": "Same space each side"
+        }
+      },
+      {
+        "t": "Make a practice stroke. Swing the putter back to the back tee and through to the front tee.",
+        "s": {
+          "k": "g",
+          "seq": [
+            "puttAddr",
+            "puttBack",
+            "puttThru"
+          ],
+          "club": "putter",
+          "stance": 16,
+          "slow": 2,
+          "hl": "club",
+          "label": "Back the same as through"
+        }
+      },
+      {
+        "t": "Now putt the ball with that same stroke. Keep it smooth. Don't stop at the ball.",
+        "s": {
+          "k": "g",
+          "seq": [
+            "puttAddr",
+            "puttBack",
+            "puttThru"
+          ],
+          "club": "putter",
+          "stance": 16,
+          "ball": true,
+          "shot": "putt",
+          "label": "Smooth, no stopping"
+        }
+      },
+      {
+        "t": "Hit 5 balls and watch how far they roll. Equal strokes give the same distance each time.",
+        "s": {
+          "k": "gr",
+          "hole": [
+            340,
+            125
+          ],
+          "tees": [
+            [
+              160,
+              125
+            ],
+            [
+              240,
+              125
+            ]
+          ],
+          "rolls": [
+            {
+              "f": [
+                200,
+                125
+              ],
+              "to": [
+                300,
+                122
+              ],
+              "inn": false
+            },
+            {
+              "f": [
+                200,
+                125
+              ],
+              "to": [
+                305,
+                128
+              ],
+              "inn": false
+            },
+            {
+              "f": [
+                200,
+                125
+              ],
+              "to": [
+                298,
+                125
+              ],
+              "inn": false
+            }
+          ],
+          "label": "Same roll each time"
+        }
+      },
+      {
+        "t": "Move both tees out a bit farther for a longer putt. Keep back and through the same size.",
+        "s": {
+          "k": "gr",
+          "hole": [
+            350,
+            125
+          ],
+          "balls": [
+            [
+              160,
+              125
+            ]
+          ],
+          "tees": [
+            [
+              100,
+              125
+            ],
+            [
+              220,
+              125
+            ]
+          ],
+          "rolls": [
+            {
+              "f": [
+                160,
+                125
+              ],
+              "to": [
+                340,
+                124
+              ],
+              "inn": false
+            },
+            {
+              "f": [
+                160,
+                125
+              ],
+              "to": [
+                350,
+                125
+              ],
+              "inn": true
+            }
+          ],
+          "label": "Longer putt, longer stroke"
+        }
+      }
+    ]
   }
 ]
