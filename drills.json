@@ -1495,5 +1495,169 @@
         }
       }
     ]
+  },
+  {
+    "id": "2026-12-09-swoosh-drill",
+    "cat": "swing",
+    "name": "Swoosh Drill",
+    "min": 5,
+    "where": "Home",
+    "need": "1 club",
+    "added": "2026-12-09",
+    "steps": [
+      {
+        "t": "Flip your club upside down. Hold it just under the clubhead.",
+        "s": {
+          "k": "g",
+          "seq": [
+            "address"
+          ],
+          "hl": "hands",
+          "label": "Hold the head end"
+        }
+      },
+      {
+        "t": "Set up like normal. Pick a spot on the ground where the ball would be.",
+        "s": {
+          "k": "g",
+          "seq": [
+            "address"
+          ],
+          "hl": "ball",
+          "label": "Pretend ball"
+        }
+      },
+      {
+        "t": "Make a smooth, full swing. Listen for the swoosh sound.",
+        "s": {
+          "k": "g",
+          "seq": [
+            "address",
+            "takeaway",
+            "top",
+            "down",
+            "impact",
+            "finish"
+          ],
+          "slow": 2,
+          "label": "Listen"
+        }
+      },
+      {
+        "t": "The loudest swoosh should come after the ball spot, toward the target. If it is behind the ball, you let go too early.",
+        "s": {
+          "k": "g",
+          "seq": [
+            "impact",
+            "through"
+          ],
+          "hl": "hands",
+          "label": "Swoosh out front"
+        }
+      },
+      {
+        "t": "Do 10 swings. Then hit a few real balls with the same feel.",
+        "s": {
+          "k": "g",
+          "seq": [
+            "address",
+            "takeaway",
+            "top",
+            "down",
+            "impact",
+            "finish"
+          ],
+          "ball": true,
+          "shot": "full"
+        }
+      }
+    ]
+  },
+  {
+    "id": "2026-12-09-trail-toe-chips",
+    "cat": "chip",
+    "name": "Back-Toe Chips",
+    "min": 10,
+    "where": "Practice green",
+    "need": "Wedge, 5 balls",
+    "added": "2026-12-09",
+    "steps": [
+      {
+        "t": "Take your chip setup with the ball in the middle. Keep your feet close.",
+        "s": {
+          "k": "g",
+          "seq": [
+            "chipAddr"
+          ],
+          "stance": 14,
+          "ball": true,
+          "hl": "feet"
+        }
+      },
+      {
+        "t": "Lift your back heel so only the back toe touches the ground. Now most of your weight is on your front foot.",
+        "s": {
+          "k": "g",
+          "seq": [
+            "chipAddr"
+          ],
+          "stance": 14,
+          "ball": true,
+          "hl": "hips",
+          "label": "Weight on front foot"
+        }
+      },
+      {
+        "t": "Chip with a small, rocking stroke. Stay on that front foot the whole time.",
+        "s": {
+          "k": "g",
+          "seq": [
+            "chipAddr",
+            "chipBack",
+            "chipThru"
+          ],
+          "stance": 14,
+          "ball": true,
+          "shot": "chip",
+          "slow": 2
+        }
+      },
+      {
+        "t": "Listen for ball first, then a light brush of grass. The ball should pop up and roll out.",
+        "s": {
+          "k": "f",
+          "flag": 330,
+          "shots": [
+            {
+              "land": 230,
+              "stop": 320,
+              "h": 30,
+              "lbl": "Clean chip"
+            }
+          ]
+        }
+      },
+      {
+        "t": "Hit 5 chips with the heel up. Then hit 5 with both feet down and keep the same feel.",
+        "s": {
+          "k": "f",
+          "flag": 330,
+          "shots": [
+            {
+              "land": 225,
+              "stop": 315,
+              "h": 30,
+              "lbl": "Heel up"
+            },
+            {
+              "land": 228,
+              "stop": 322,
+              "h": 30,
+              "lbl": "Feet down"
+            }
+          ]
+        }
+      }
+    ]
   }
 ]
