@@ -1659,5 +1659,288 @@
         }
       }
     ]
+  },
+  {
+    "id": "2026-12-11-easy-swing-extra-club",
+    "cat": "long",
+    "name": "Extra Club, Easy Swing",
+    "min": 15,
+    "where": "Range",
+    "need": "7 iron, 6 iron, a bucket of balls",
+    "added": "2026-12-11",
+    "steps": [
+      {
+        "t": "Pick a flag you can reach with your 7 iron. Hit 3 balls at it with your normal swing.",
+        "s": {
+          "k": "r",
+          "targets": [
+            [
+              200,
+              70
+            ]
+          ],
+          "shots": [
+            {
+              "to": [
+                170,
+                95
+              ],
+              "c": -12
+            },
+            {
+              "to": [
+                230,
+                60
+              ],
+              "c": 14
+            },
+            {
+              "to": [
+                195,
+                110
+              ],
+              "c": -4
+            }
+          ]
+        }
+      },
+      {
+        "t": "Now take one more club, your 6 iron. Aim at the same flag.",
+        "s": {
+          "k": "g",
+          "seq": [
+            "address"
+          ],
+          "ball": true,
+          "hl": "club",
+          "label": "One more club"
+        }
+      },
+      {
+        "t": "Swing at about 3 out of 4 speed. Keep it smooth from start to finish.",
+        "s": {
+          "k": "g",
+          "seq": [
+            "address",
+            "takeaway",
+            "top",
+            "down",
+            "impact",
+            "finish"
+          ],
+          "ball": true,
+          "shot": "full",
+          "slow": 3,
+          "count": true,
+          "label": "Smooth, not hard"
+        }
+      },
+      {
+        "t": "Hold your finish until the ball lands. Stay in balance.",
+        "s": {
+          "k": "g",
+          "seq": [
+            "finish"
+          ],
+          "hl": "feet",
+          "label": "Hold it"
+        }
+      },
+      {
+        "t": "Hit 10 balls this way. Most should go as far as your 7 iron, but straighter.",
+        "s": {
+          "k": "r",
+          "targets": [
+            [
+              200,
+              70
+            ]
+          ],
+          "shots": [
+            {
+              "to": [
+                195,
+                72
+              ],
+              "c": -3
+            },
+            {
+              "to": [
+                208,
+                68
+              ],
+              "c": 4
+            },
+            {
+              "to": [
+                200,
+                78
+              ],
+              "c": 1
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "2026-12-11-three-line-putts",
+    "cat": "putt",
+    "name": "Three-Line Putts",
+    "min": 10,
+    "where": "Practice green",
+    "need": "Putter, 3 balls, 1 tee",
+    "added": "2026-12-11",
+    "steps": [
+      {
+        "t": "Find a putt about 10 feet long that runs across a slope. Put 3 balls in a row at your spot.",
+        "s": {
+          "k": "gr",
+          "hole": [
+            320,
+            110
+          ],
+          "balls": [
+            [
+              90,
+              150
+            ],
+            [
+              80,
+              150
+            ],
+            [
+              70,
+              150
+            ]
+          ],
+          "labels": [
+            [
+              200,
+              215,
+              "slope runs down this way"
+            ]
+          ],
+          "label": "10 feet, across a slope"
+        }
+      },
+      {
+        "t": "Putt the first ball straight at the hole. Watch which way it falls away.",
+        "s": {
+          "k": "gr",
+          "hole": [
+            320,
+            110
+          ],
+          "balls": [
+            [
+              80,
+              150
+            ],
+            [
+              70,
+              150
+            ]
+          ],
+          "aim": true,
+          "rolls": [
+            {
+              "f": [
+                90,
+                150
+              ],
+              "to": [
+                305,
+                150
+              ],
+              "inn": false
+            }
+          ],
+          "label": "Straight: it misses low"
+        }
+      },
+      {
+        "t": "Push a tee in a little above the hole. Putt the second ball at the tee.",
+        "s": {
+          "k": "gr",
+          "hole": [
+            320,
+            110
+          ],
+          "tees": [
+            [
+              320,
+              80
+            ]
+          ],
+          "balls": [
+            [
+              70,
+              150
+            ]
+          ],
+          "rolls": [
+            {
+              "f": [
+                80,
+                150
+              ],
+              "to": [
+                318,
+                118
+              ],
+              "inn": false
+            }
+          ],
+          "label": "Aim a bit higher"
+        }
+      },
+      {
+        "t": "If it still missed low, aim even higher with the third ball. If it missed high, aim lower.",
+        "s": {
+          "k": "gr",
+          "hole": [
+            320,
+            110
+          ],
+          "tees": [
+            [
+              320,
+              65
+            ]
+          ],
+          "rolls": [
+            {
+              "f": [
+                70,
+                150
+              ],
+              "to": [
+                320,
+                110
+              ],
+              "inn": true
+            }
+          ],
+          "label": "Adjust and hole it"
+        }
+      },
+      {
+        "t": "Remember which aim worked. Do this on 3 different slopes.",
+        "s": {
+          "k": "g",
+          "seq": [
+            "puttAddr",
+            "puttBack",
+            "puttThru"
+          ],
+          "club": "putter",
+          "stance": 16,
+          "ball": true,
+          "shot": "putt",
+          "label": "Trust the higher line"
+        }
+      }
+    ]
   }
 ]
