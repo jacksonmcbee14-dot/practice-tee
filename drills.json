@@ -1942,5 +1942,198 @@
         }
       }
     ]
+  },
+  {
+    "id": "2026-12-13-pause-at-the-top",
+    "cat": "swing",
+    "name": "Pause at the Top",
+    "min": 10,
+    "where": "Home or Range",
+    "need": "7 iron, a few balls",
+    "added": "2026-12-13",
+    "steps": [
+      {
+        "t": "Take your normal setup with a 7 iron. No ball yet.",
+        "s": {
+          "k": "g",
+          "seq": [
+            "address"
+          ],
+          "label": "Normal setup"
+        }
+      },
+      {
+        "t": "Swing back slowly to the top. Stop there and count \"one-two\". Stay still.",
+        "s": {
+          "k": "g",
+          "seq": [
+            "address",
+            "takeaway",
+            "top"
+          ],
+          "slow": 3,
+          "hl": "hands",
+          "label": "Stop and count 1-2"
+        }
+      },
+      {
+        "t": "From the stop, start down slowly. Let the club fall. Do not throw it with your hands.",
+        "s": {
+          "k": "g",
+          "seq": [
+            "top",
+            "down",
+            "impact",
+            "finish"
+          ],
+          "slow": 3,
+          "label": "Start down easy"
+        }
+      },
+      {
+        "t": "Do 5 practice swings like this. Then hit 5 balls with the same pause.",
+        "s": {
+          "k": "g",
+          "seq": [
+            "top",
+            "down",
+            "impact",
+            "finish"
+          ],
+          "ball": true,
+          "shot": "full",
+          "label": "Now with a ball"
+        }
+      },
+      {
+        "t": "Last, hit 5 balls with no pause. Keep that same smooth, unhurried start down.",
+        "s": {
+          "k": "g",
+          "seq": [
+            "address",
+            "takeaway",
+            "top",
+            "down",
+            "impact",
+            "finish"
+          ],
+          "ball": true,
+          "shot": "full",
+          "label": "No pause, same feel"
+        }
+      }
+    ]
+  },
+  {
+    "id": "2026-12-13-thumbs-off-chips",
+    "cat": "chip",
+    "name": "Thumbs-Off Chips",
+    "min": 10,
+    "where": "Chipping green",
+    "need": "Wedge, 5 balls",
+    "added": "2026-12-13",
+    "steps": [
+      {
+        "t": "Set up for a short chip. Narrow stance, ball in the middle.",
+        "s": {
+          "k": "g",
+          "seq": [
+            "chipAddr"
+          ],
+          "stance": 14,
+          "ball": true,
+          "label": "Chip setup"
+        }
+      },
+      {
+        "t": "Now lift both thumbs off the grip. Hold the club with just your fingers.",
+        "s": {
+          "k": "g",
+          "seq": [
+            "chipAddr"
+          ],
+          "stance": 14,
+          "ball": true,
+          "hl": "hands",
+          "label": "Thumbs off"
+        }
+      },
+      {
+        "t": "Make small, soft chip swings. The club will feel light. Let it swing.",
+        "s": {
+          "k": "g",
+          "seq": [
+            "chipAddr",
+            "chipBack",
+            "chipThru"
+          ],
+          "stance": 14,
+          "ball": true,
+          "shot": "chip",
+          "slow": 2,
+          "label": "Light and loose"
+        }
+      },
+      {
+        "t": "Chip 5 balls to a hole about 10 steps away. Notice how softly the ball lands.",
+        "s": {
+          "k": "f",
+          "flag": 330,
+          "shots": [
+            {
+              "land": 240,
+              "stop": 320,
+              "h": 40,
+              "lbl": "Soft landing"
+            }
+          ]
+        }
+      },
+      {
+        "t": "Put your thumbs back on. Chip 5 more and keep that same light feel.",
+        "s": {
+          "k": "gr",
+          "edge": true,
+          "hole": [
+            300,
+            125
+          ],
+          "rolls": [
+            {
+              "f": [
+                60,
+                140
+              ],
+              "to": [
+                292,
+                130
+              ]
+            },
+            {
+              "f": [
+                60,
+                140
+              ],
+              "to": [
+                312,
+                118
+              ]
+            },
+            {
+              "f": [
+                60,
+                140
+              ],
+              "to": [
+                300,
+                125
+              ],
+              "inn": true
+            }
+          ],
+          "label": "Same soft feel"
+        }
+      }
+    ]
   }
 ]
