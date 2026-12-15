@@ -2135,5 +2135,410 @@
         }
       }
     ]
+  },
+  {
+    "id": "2026-12-15-leapfrog-putts",
+    "cat": "putt",
+    "name": "Leapfrog Putts",
+    "min": 10,
+    "where": "Practice green",
+    "need": "Putter, 5 balls, a spare club",
+    "added": "2026-12-15",
+    "steps": [
+      {
+        "t": "Lay a spare club on the green about 30 feet away. It is your back wall. Put 5 balls by your feet.",
+        "s": {
+          "k": "gr",
+          "clubs": [
+            [
+              350,
+              50,
+              350,
+              200
+            ]
+          ],
+          "balls": [
+            [
+              40,
+              115
+            ],
+            [
+              40,
+              125
+            ],
+            [
+              40,
+              135
+            ],
+            [
+              30,
+              120
+            ],
+            [
+              30,
+              130
+            ]
+          ],
+          "labels": [
+            [
+              350,
+              40,
+              "club"
+            ],
+            [
+              195,
+              100,
+              "about 30 ft"
+            ]
+          ],
+          "label": "Club = back wall"
+        }
+      },
+      {
+        "t": "Putt the first ball softly. Try to stop it about 6 feet away.",
+        "s": {
+          "k": "gr",
+          "clubs": [
+            [
+              350,
+              50,
+              350,
+              200
+            ]
+          ],
+          "rolls": [
+            {
+              "f": [
+                40,
+                125
+              ],
+              "to": [
+                100,
+                125
+              ]
+            }
+          ],
+          "labels": [
+            [
+              350,
+              40,
+              "club"
+            ]
+          ],
+          "label": "Ball 1: short and soft"
+        }
+      },
+      {
+        "t": "Putt the next ball a little past the last one. Keep each ball just past the one before.",
+        "s": {
+          "k": "gr",
+          "clubs": [
+            [
+              350,
+              50,
+              350,
+              200
+            ]
+          ],
+          "balls": [
+            [
+              100,
+              125
+            ]
+          ],
+          "rolls": [
+            {
+              "f": [
+                40,
+                125
+              ],
+              "to": [
+                160,
+                128
+              ]
+            },
+            {
+              "f": [
+                40,
+                125
+              ],
+              "to": [
+                220,
+                122
+              ]
+            },
+            {
+              "f": [
+                40,
+                125
+              ],
+              "to": [
+                280,
+                126
+              ]
+            }
+          ],
+          "labels": [
+            [
+              350,
+              40,
+              "club"
+            ]
+          ],
+          "label": "Each one a bit farther"
+        }
+      },
+      {
+        "t": "If a ball stops short of the last one, or touches the club, start over.",
+        "s": {
+          "k": "gr",
+          "clubs": [
+            [
+              350,
+              50,
+              350,
+              200
+            ]
+          ],
+          "balls": [
+            [
+              100,
+              125
+            ],
+            [
+              160,
+              128
+            ],
+            [
+              220,
+              122
+            ]
+          ],
+          "rolls": [
+            {
+              "f": [
+                40,
+                125
+              ],
+              "to": [
+                195,
+                132
+              ]
+            }
+          ],
+          "labels": [
+            [
+              350,
+              40,
+              "club"
+            ]
+          ],
+          "label": "Short? Start over"
+        }
+      },
+      {
+        "t": "Goal: fit all 5 balls between your feet and the club. Then try it with 6 balls.",
+        "s": {
+          "k": "gr",
+          "clubs": [
+            [
+              350,
+              50,
+              350,
+              200
+            ]
+          ],
+          "balls": [
+            [
+              100,
+              125
+            ],
+            [
+              160,
+              128
+            ],
+            [
+              220,
+              122
+            ],
+            [
+              280,
+              126
+            ],
+            [
+              330,
+              124
+            ]
+          ],
+          "labels": [
+            [
+              350,
+              40,
+              "club"
+            ]
+          ],
+          "label": "5 in a row!"
+        }
+      }
+    ]
+  },
+  {
+    "id": "2026-12-15-know-your-distances",
+    "cat": "long",
+    "name": "Know Your Distances",
+    "min": 25,
+    "where": "Range",
+    "need": "Pitching wedge, 7 iron, a wood, a bucket of balls",
+    "added": "2026-12-15",
+    "steps": [
+      {
+        "t": "Pick 3 clubs, like a wedge, a 7 iron and a wood. Find the flags on the range with yards on them.",
+        "s": {
+          "k": "r",
+          "targets": [
+            [
+              200,
+              160
+            ],
+            [
+              200,
+              105
+            ],
+            [
+              200,
+              45
+            ]
+          ],
+          "aim": true
+        }
+      },
+      {
+        "t": "Hit 10 balls with your wedge. Use your normal swing, not your hardest one.",
+        "s": {
+          "k": "g",
+          "seq": [
+            "address",
+            "takeaway",
+            "top",
+            "down",
+            "impact",
+            "finish"
+          ],
+          "ball": true,
+          "label": "Normal swing"
+        }
+      },
+      {
+        "t": "Watch where each ball lands, not where it rolls to. Most balls will land in one group.",
+        "s": {
+          "k": "r",
+          "targets": [
+            [
+              200,
+              160
+            ],
+            [
+              200,
+              105
+            ],
+            [
+              200,
+              45
+            ]
+          ],
+          "shots": [
+            {
+              "to": [
+                195,
+                150
+              ],
+              "c": -3
+            },
+            {
+              "to": [
+                210,
+                145
+              ],
+              "c": 4
+            },
+            {
+              "to": [
+                190,
+                170
+              ],
+              "c": -5
+            },
+            {
+              "to": [
+                230,
+                185
+              ],
+              "c": 12
+            },
+            {
+              "to": [
+                204,
+                152
+              ],
+              "c": 1
+            }
+          ]
+        }
+      },
+      {
+        "t": "Skip the best one and the bad ones. Write down where most of them landed.",
+        "s": {
+          "k": "g",
+          "seq": [
+            "finish"
+          ],
+          "hl": "hands",
+          "label": "Write it down"
+        }
+      },
+      {
+        "t": "Do the same with your 7 iron and your wood. Use these numbers to pick a club on the course.",
+        "s": {
+          "k": "r",
+          "targets": [
+            [
+              200,
+              160
+            ],
+            [
+              200,
+              105
+            ],
+            [
+              200,
+              45
+            ]
+          ],
+          "shots": [
+            {
+              "to": [
+                202,
+                155
+              ],
+              "c": 2
+            },
+            {
+              "to": [
+                196,
+                108
+              ],
+              "c": -4
+            },
+            {
+              "to": [
+                208,
+                52
+              ],
+              "c": 6
+            }
+          ]
+        }
+      }
+    ]
   }
 ]
