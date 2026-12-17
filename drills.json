@@ -2540,5 +2540,201 @@
         }
       }
     ]
+  },
+  {
+    "id": "2026-12-17-hinge-and-hold",
+    "cat": "chip",
+    "name": "Hinge and Hold",
+    "min": 10,
+    "where": "Practice green",
+    "need": "Wedge, 10 balls, towel",
+    "added": "2026-12-17",
+    "steps": [
+      {
+        "t": "Set up for a short pitch. Feet a little narrow. Ball in the middle.",
+        "s": {
+          "k": "g",
+          "seq": [
+            "chipAddr"
+          ],
+          "stance": 18,
+          "ball": true,
+          "label": "Narrow stance"
+        }
+      },
+      {
+        "t": "Swing back and let your wrists bend early. The club points up at the sky.",
+        "s": {
+          "k": "g",
+          "seq": [
+            "chipAddr",
+            "p9"
+          ],
+          "hl": "hands",
+          "ball": true,
+          "stance": 18,
+          "label": "Hinge the wrists"
+        }
+      },
+      {
+        "t": "Turn through. Keep your wrists firm so the clubhead stays behind your hands.",
+        "s": {
+          "k": "g",
+          "seq": [
+            "p9",
+            "impact",
+            "chipThru"
+          ],
+          "hl": "club",
+          "ball": true,
+          "stance": 18,
+          "shot": "pitch",
+          "slow": 2,
+          "label": "Hold the angle"
+        }
+      },
+      {
+        "t": "Freeze at the finish. The club face should point at the sky.",
+        "s": {
+          "k": "g",
+          "seq": [
+            "chipThru"
+          ],
+          "hl": "club",
+          "stance": 18,
+          "label": "Hold and check"
+        }
+      },
+      {
+        "t": "Put a towel on the green. Hit 10 balls and try to land each one on it.",
+        "s": {
+          "k": "f",
+          "flag": 330,
+          "towel": 250,
+          "shots": [
+            {
+              "land": 245,
+              "stop": 300,
+              "h": 70,
+              "lbl": "Wedge"
+            },
+            {
+              "land": 255,
+              "stop": 315,
+              "h": 75,
+              "lbl": "Wedge"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "2026-12-17-pick-a-spot",
+    "cat": "long",
+    "name": "Pick a Spot",
+    "min": 15,
+    "where": "Range",
+    "need": "7 iron, spare club, 10 balls",
+    "added": "2026-12-17",
+    "steps": [
+      {
+        "t": "Stand behind the ball. Pick a flag to hit at.",
+        "s": {
+          "k": "r",
+          "targets": [
+            [
+              200,
+              40
+            ]
+          ],
+          "aim": true
+        }
+      },
+      {
+        "t": "Find a spot on the grass a few feet in front of the ball. It should sit on the line to the flag.",
+        "s": {
+          "k": "r",
+          "targets": [
+            [
+              200,
+              40
+            ]
+          ],
+          "clubs": [
+            [
+              200,
+              200,
+              200,
+              140
+            ]
+          ],
+          "aim": true
+        }
+      },
+      {
+        "t": "Walk in. Aim the club face at that spot, not the far flag. Then set your feet.",
+        "s": {
+          "k": "g",
+          "seq": [
+            "address"
+          ],
+          "hl": "club",
+          "ball": true,
+          "label": "Aim at the spot"
+        }
+      },
+      {
+        "t": "Take one look at the flag. Then swing.",
+        "s": {
+          "k": "g",
+          "seq": [
+            "address",
+            "takeaway",
+            "top",
+            "down",
+            "impact",
+            "finish"
+          ],
+          "ball": true,
+          "shot": "full"
+        }
+      },
+      {
+        "t": "Do this for every ball. Count how many finish near the flag.",
+        "s": {
+          "k": "r",
+          "targets": [
+            [
+              200,
+              40
+            ]
+          ],
+          "shots": [
+            {
+              "to": [
+                195,
+                50
+              ],
+              "c": 0
+            },
+            {
+              "to": [
+                215,
+                60
+              ],
+              "c": 5
+            },
+            {
+              "to": [
+                185,
+                55
+              ],
+              "c": -4
+            }
+          ]
+        }
+      }
+    ]
   }
 ]
